@@ -1,0 +1,3 @@
+# Model checkpoints and large binary weights
+*.pth
+
